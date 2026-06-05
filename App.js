@@ -49,8 +49,8 @@ function Landing({ go }) {
       {/* the big hero text */}
       <Text style={styles.hero}>see it.{'\n'}want it.{'\n'}cop it.</Text>
       <Text style={styles.tagline}>
-        one place for stuff that actually goes hard. sneakers, tees, tech —
-        all the drops, none of the scrolling through 50 sketchy sites.
+        one place for stuff that actually goes hard. all the drops, none of
+        the scrolling through 50 sketchy sites.
       </Text>
 
       {/* login / register buttons (they go to empty pages for now, thats allowed) */}
