@@ -21,6 +21,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "4d114dcf-cd30-437b-901e-88ff4b825ee7"
+      }
+    },
+    "owner": "shauryalowkeygotaura"
   }
 }
