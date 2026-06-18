@@ -8,8 +8,6 @@ import {
   ScrollView,
 } from 'react-native';
 
-// didnt wanna set up react navigation for 3 screens so im just
-// swapping them with state. works fine
 export default function App() {
   const [screen, setScreen] = useState('home');
 
@@ -23,7 +21,6 @@ export default function App() {
   );
 }
 
-// fake products for now, backend is a later week problem
 const drops = [
   { id: 1, name: 'oversized graphic tee', price: '₹799', tag: 'hot' },
   { id: 2, name: 'retro runner sneakers', price: '₹3,499', tag: 'new' },
@@ -33,12 +30,10 @@ const drops = [
 ];
 
 function Landing({ go }) {
-  // counter does nothing useful yet, just felt wrong to have a shop with no cart
   const [cart, setCart] = useState(0);
 
   return (
     <ScrollView contentContainerStyle={styles.scroll}>
-      {/* top bar */}
       <View style={styles.topbar}>
         <Text style={styles.logo}>copt.</Text>
         <View style={styles.cartPill}>
@@ -46,14 +41,12 @@ function Landing({ go }) {
         </View>
       </View>
 
-      {/* the big hero text */}
       <Text style={styles.hero}>see it.{'\n'}want it.{'\n'}cop it.</Text>
       <Text style={styles.tagline}>
         one place for stuff that actually goes hard. all the drops, none of
         the scrolling through 50 sketchy sites.
       </Text>
 
-      {/* login / register buttons (they go to empty pages for now, thats allowed) */}
       <View style={styles.btnRow}>
         <Pressable
           style={({ pressed }) => [styles.btn, pressed && styles.btnPressed]}
@@ -73,7 +66,6 @@ function Landing({ go }) {
         </Pressable>
       </View>
 
-      {/* this weeks drops */}
       <Text style={styles.sectionTitle}>this week's drops</Text>
       {drops.map((item) => (
         <Pressable
@@ -97,7 +89,6 @@ function Landing({ go }) {
   );
 }
 
-// one component for both login and signup since theyre both empty rn
 function EmptyPage({ title, go }) {
   return (
     <View style={styles.empty}>
@@ -120,7 +111,7 @@ function EmptyPage({ title, go }) {
 const styles = StyleSheet.create({
   app: {
     flex: 1,
-    backgroundColor: '#0d0d0f', // dark mode only. light mode users stay strong
+    backgroundColor: '#0d0d0f',
   },
   scroll: {
     padding: 24,
@@ -176,7 +167,7 @@ const styles = StyleSheet.create({
     borderRadius: 12,
   },
   btnPressed: {
-    opacity: 0.7, // poor mans press animation
+    opacity: 0.7,
   },
   btnGhost: {
     backgroundColor: 'transparent',
