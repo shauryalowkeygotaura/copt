@@ -54,7 +54,6 @@ export default function Register({ go }) {
         city: city.trim(),
         createdAt: serverTimestamp(),
       });
-      // on success App's auth listener swaps to the profile screen
     } catch (e) {
       setErr(authMessage(e.code));
       setBusy(false);

@@ -29,7 +29,6 @@ export default function Login({ go }) {
     setBusy(true);
     try {
       await signInWithEmailAndPassword(auth, email.trim(), password);
-      // on success App's auth listener swaps to the profile screen
     } catch (e) {
       setErr(authMessage(e.code));
       setBusy(false);
