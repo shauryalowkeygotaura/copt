@@ -2,6 +2,12 @@
 
 e-commerce app for exun appdev inductions.
 
+## Quick start
+
+```bash
+git clone https://github.com/shauryalowkeygotaura/copt && cd copt && npm install && npx expo start
+```
+
 ## week 2 (now)
 
 those login/signup buttons that went nowhere in week 1? they work now. full auth + a real database behind them.
